@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your Name | Portfolio</title>
+<meta name="description" content="Portfolio of Your Name, web designer and developer.">
+<style>
+:root{--p:#6d35f2;--d:#0e1020;--t:#15172b;--m:#5d6075;--soft:#f5f2ff}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--t);background:#fff;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1100px;margin:auto;padding:0 20px}
+header{position:sticky;top:0;background:#fffffff2;border-bottom:1px solid #eee;z-index:9}
+nav.wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:14px;padding-bottom:14px;flex-wrap:wrap}
+.logo{font-weight:800;font-size:1.3rem}.logo span,.accent{color:var(--p)}
+.links{display:flex;gap:22px;font-size:.92rem;font-weight:600;flex-wrap:wrap}
+.links a:hover{color:var(--p)}
+.btn{display:inline-block;background:var(--p);color:#fff;padding:11px 22px;border-radius:8px;font-weight:700;font-size:.9rem;border:2px solid var(--p)}
+.btn.line{background:#fff;color:var(--t);border-color:#c9c6d8}
+.hero{background:linear-gradient(110deg,#fff 40%,var(--soft))}
+.two{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+.hero .two{padding-top:56px;padding-bottom:56px}
+.tag{letter-spacing:.2em;font-size:.75rem;font-weight:700;text-transform:uppercase}
+h1{font-size:clamp(2.2rem,5vw,3.5rem);line-height:1.1;margin:12px 0 16px}
+h2{font-size:clamp(1.5rem,3vw,2rem);line-height:1.2;margin-bottom:20px}
+.actions{display:flex;gap:12px;margin:24px 0 32px;flex-wrap:wrap}
+.stats{display:flex;gap:36px;flex-wrap:wrap}
+.stats b{display:block;font-size:1.8rem}.stats small{color:var(--m)}
+.photo{position:relative;width:min(340px,100%);aspect-ratio:1;margin:auto;border-radius:45% 55% 52% 48%/55% 45% 55% 45%;background:linear-gradient(135deg,#b9a2ff,#6d35f2);display:grid;place-items:center;color:#fff;font-size:5rem;font-weight:800}
+.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border-radius:inherit}
+section{padding:48px 0}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(160px,1fr))}
+.card{background:var(--soft);border-radius:12px;padding:22px 16px;text-align:center;font-weight:700}
+.card i{display:grid;place-items:center;width:48px;height:48px;margin:0 auto 12px;border-radius:12px;background:var(--p);color:#fff;font-style:normal}
+.card small{display:block;color:var(--m);font-weight:400}
+.chart{display:flex;align-items:flex-end;gap:10px;height:220px;padding:22px;border:8px solid var(--d);border-radius:14px}
+.chart span{flex:1;background:linear-gradient(#6d35f2,#c4b3ff);border-radius:4px 4px 0 0}
+.projects{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.project{min-height:180px;border-radius:12px;padding:22px;color:#fff;display:flex;flex-direction:column;justify-content:space-between;transition:transform .2s}
+.project:hover{transform:translateY(-4px)}
+.project h3{text-transform:uppercase}
+.skills{display:flex;flex-wrap:wrap;gap:12px}
+.skills span{border:1px solid #ded8f5;border-radius:30px;padding:8px 20px;font-weight:700}
+.about{background:var(--soft)}
+footer{background:var(--d);color:#d6d7e4;padding:48px 0 20px;font-size:.92rem}
+footer .grid{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+footer h3{color:#fff;margin-bottom:10px;font-size:1rem}
+footer a{display:block}footer a:hover{color:#b9a2ff}
+.copy{border-top:1px solid #2a2d45;margin-top:32px;padding-top:16px}
+@media(max-width:760px){.two{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<header>
+  <nav class="wrap">
+    <a class="logo" href="#home">Your<span>Name</span></a>
+    <div class="links">
+      <a href="#home">Home</a><a href="#services">Services</a><a href="#about">About</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
+    </div>
+    <a class="btn" href="#contact">Hire Me →</a>
+  </nav>
+</header>
+
+<main>
+<div class="hero" id="home">
+  <div class="wrap two">
+    <div>
+      <p class="tag">Web Designer &amp; Developer</p>
+      <h1>I Build Websites<br><span class="accent">For The Digital World</span></h1>
+      <p>I design and develop clean, responsive websites that help people and businesses look their best online.</p>
+      <div class="actions">
+        <a class="btn" href="#projects">View My Work →</a>
+        <a class="btn line" href="resume.pdf">Download Resume</a>
+      </div>
+      <!-- Replace with your real numbers -->
+      <div class="stats">
+        <div><b>00</b><small>Projects Completed</small></div>
+        <div><b>00</b><small>Technologies</small></div>
+        <div><b>00</b><small>Years Learning</small></div>
+      </div>
+    </div>
+    <!-- Add photo.jpg to the repo; initials show until you do -->
+    <div class="photo">YN<img src="photo.jpg" alt="Photo of Your Name" onerror="this.remove()"></div>
+  </div>
+</div>
+
+<section id="services">
+  <div class="wrap">
+    <h2>What I <span class="accent">Do</span></h2>
+    <div class="grid">
+      <div class="card"><i>&lt;/&gt;</i>Web Development<small>HTML, CSS, JavaScript</small></div>
+      <div class="card"><i>✎</i>UI Design<small>Layouts and prototypes</small></div>
+      <div class="card"><i>▯</i>Responsive Design<small>Works on every screen</small></div>
+      <div class="card"><i>⌕</i>Basic SEO<small>Easier to find</small></div>
+      <div class="card"><i>⚙</i>Maintenance<small>Fixes and updates</small></div>
+    </div>
+  </div>
+</section>
+
+<section id="about" class="about">
+  <div class="wrap two">
+    <div>
+      <h2>Real Ideas.<br><span class="accent">Real Websites.</span></h2>
+      <p>Write 3–4 lines about yourself: what you study or do, what you enjoy building, and what kind of work you are looking for.</p>
+      <div class="actions"><a class="btn" href="#contact">Let's Talk →</a></div>
+    </div>
+    <div class="chart" aria-hidden="true"><span style="height:25%"></span><span style="height:40%"></span><span style="height:35%"></span><span style="height:55%"></span><span style="height:68%"></span><span style="height:82%"></span><span style="height:100%"></span></div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="wrap">
+    <h2>My <span class="accent">Projects</span></h2>
+    <!-- Change each href to your project link -->
+    <div class="grid projects">
+      <a class="project" href="#" style="background:linear-gradient(135deg,#17192e,#454a6e)"><h3>Project One</h3><p>Short description and tools used →</p></a>
+      <a class="project" href="#" style="background:linear-gradient(135deg,#7b2d6b,#c4577f)"><h3>Project Two</h3><p>Short description and tools used →</p></a>
+      <a class="project" href="#" style="background:linear-gradient(135deg,#0c4a4a,#16806a)"><h3>Project Three</h3><p>Short description and tools used →</p></a>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>My <span class="accent">Skills</span></h2>
+    <div class="skills"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Git</span><span>GitHub</span></div>
+  </div>
+</section>
+</main>
+
+<footer id="contact">
+  <div class="wrap">
+    <div class="grid">
+      <div><h3>YourName</h3><p>Ideas. Design. Code.</p></div>
+      <div><h3>Quick Links</h3><a href="#home">Home</a><a href="#about">About</a><a href="#projects">Projects</a></div>
+      <div><h3>Get In Touch</h3><a href="mailto:you@example.com">you@example.com</a><a href="https://github.com/your-username">GitHub</a><a href="https://www.linkedin.com/in/your-username">LinkedIn</a></div>
+    </div>
+    <p class="copy">© 2026 Your Name. All rights reserved.</p>
+  </div>
+</footer>
+</body>
+</html>
